@@ -1,0 +1,5 @@
+# Core computer-vision dependencies
+opencv-python
+numpy
+
+# Add hardware-specific and interface dependencies after implementation is uploaded.
